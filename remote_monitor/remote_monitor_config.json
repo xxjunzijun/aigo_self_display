@@ -1,0 +1,12 @@
+{
+  "ssh_host": "",
+  "ssh_port": 22,
+  "ssh_user": "",
+  "ssh_password": "",
+  "ssh_key_file": "",
+  "disk_path": "/",
+  "refresh_seconds": 3,
+  "page_switch_seconds": 3,
+  "status_template": "{status} C{cpu:.0f}% M{mem:.0f}% D{disk:.0f}%",
+  "net_temp_template": "上传{down} 下载{up} 温度{temp:.0f}°C"
+}
